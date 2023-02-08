@@ -1,3 +1,5 @@
+
+
 # ****# Abdul-Wahab-Assignment****
 
 Using Dockers Command Line : 
@@ -51,5 +53,8 @@ Docker file
 Building and Deployment of Images and Containers.
 Stopping and Restarting Containers
 Destroying containers and Destroying Images.
+
+![image](https://user-images.githubusercontent.com/16389410/217528670-c3527f70-2c5d-4ec5-b734-3a6213669564.png)
+
 
 
